@@ -24,7 +24,7 @@
     "importTitle": "Create from Modrinth Modpacks",
     "importText": "Bring your modrinth modpack to Eh's Modpack easily with as simple as ONE command (yes really), plus you can bring your configuration too! (if you pass `--include-configs`)",
     "verifyTitle": "Verify your content",
-    "verifyText": "Verify that hte modpack is right in place of everything, missing files, version warnings, wrong-loader downloads and apply the necessary",
+    "verifyText": "Verify that the modpack is right in place of everything, missing files, version warnings, wrong-loader downloads and apply the necessary",
     "buildTitle": "Build the pack",
     "buildText": "Build the modpack for all of your game versions and loaders, yes, that's the thing"
   },
